@@ -1,4 +1,4 @@
 h=int(input("Hauteur : "))
-for i in range (0,h):
-  print("*"*i)
-  i=i+3
+for i in range (h):
+  print(" "*(h-i-1)+"*"*(2*i+1))
+  
